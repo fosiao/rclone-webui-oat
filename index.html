@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rclone - Web UI</title>
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' http://localhost:* https://localhost:* http://127.0.0.1:* https://127.0.0.1:*; base-uri 'self'; form-action 'self'"
+    />
+    <link rel="stylesheet" href="vendor/oat.css" />
+    <link rel="stylesheet" href="app.css" />
+    <script src="vendor/oat.js" defer></script>
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body>
+    <div data-sidebar-layout>
+      <aside data-sidebar id="app-sidebar">
+        <header>
+          <strong>rclone</strong>
+        </header>
+        <nav>
+          <ul>
+            <li><a href="#/dashboard">Dashboard</a></li>
+            <li><a href="#/explorer">Explorer</a></li>
+            <li><a href="#/remotes">Remotes</a></li>
+            <li><a href="#/mounts">Mounts</a></li>
+            <li><a href="#/backend">Backend</a></li>
+          </ul>
+        </nav>
+        <footer>
+          <button id="theme-toggle" class="sidebar-btn">Dark</button>
+        </footer>
+      </aside>
+      <main id="main-content"></main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,226 @@
+/**
+ * @brief  App-specific styles for rclone-webui-oat.
+ */
+
+/* ===== Login ===== */
+
+/* When sidebar is hidden (login page), collapse grid to single column */
+[data-sidebar-layout].no-sidebar {
+  display: block;
+}
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 24rem;
+  padding: var(--space-6);
+}
+
+.form-group {
+  margin-bottom: var(--space-4);
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: var(--space-1);
+  font-weight: var(--font-medium);
+  font-size: var(--text-7);
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+}
+
+.text-danger {
+  color: var(--danger);
+  font-size: var(--text-7);
+  margin-top: var(--space-2);
+}
+
+/* ===== Explorer ===== */
+.explorer-pane {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-height: 400px;
+}
+
+.explorer-toolbar {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.explorer-remote-select {
+  flex: 1;
+  min-width: 8rem;
+}
+
+.explorer-actions {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.breadcrumb {
+  font-size: var(--text-7);
+  padding: var(--space-1) 0;
+  white-space: nowrap;
+  overflow-x: auto;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: var(--primary);
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.explorer-filter {
+  width: 100%;
+}
+
+.explorer-table-wrap {
+  flex: 1;
+  overflow: auto;
+}
+
+.explorer-table {
+  width: 100%;
+  font-size: var(--text-7);
+}
+
+.explorer-table th.sortable:hover {
+  background-color: var(--accent);
+}
+
+.explorer-table td:nth-child(3),
+.explorer-table td:nth-child(4) {
+  white-space: nowrap;
+  text-align: right;
+}
+
+.explorer-table th:nth-child(3),
+.explorer-table th:nth-child(4) {
+  text-align: right;
+}
+
+.explorer-row-up td {
+  font-style: italic;
+  color: var(--muted-foreground);
+}
+
+.explorer-loading {
+  text-align: center;
+  color: var(--muted-foreground);
+  padding: var(--space-8);
+}
+
+.explorer-transfer {
+  display: flex;
+  gap: var(--space-2);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--border);
+}
+
+.explorer-status {
+  color: var(--muted-foreground);
+}
+
+/* ===== Buttons ===== */
+.btn-small {
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-8);
+}
+
+.btn-danger {
+  background-color: var(--danger);
+  color: var(--danger-foreground);
+  border-color: var(--danger);
+}
+
+.btn-danger:hover {
+  opacity: 0.9;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-color: var(--primary);
+}
+
+/* ===== Cards ===== */
+.card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-medium);
+  padding: var(--space-4);
+}
+
+.card h4,
+.card h5 {
+  margin-top: 0;
+}
+
+/* ===== Dialogs ===== */
+dialog {
+  max-width: 32rem;
+  width: 90vw;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: var(--space-5);
+}
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Description Lists ===== */
+dl {
+  margin: 0;
+}
+
+dt {
+  font-size: var(--text-7);
+  color: var(--muted-foreground);
+}
+
+dd {
+  margin-left: 0;
+  margin-bottom: var(--space-2);
+}
+
+/* ===== Sidebar nav tweaks ===== */
+[data-sidebar] nav a {
+  font-size: var(--text-7);
+}
+
+[data-sidebar] footer {
+  border-top: 1px solid var(--border);
+}
+
+.sidebar-btn {
+  width: 100%;
+  margin-bottom: var(--space-2);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .explorer-pane {
+    min-height: 250px;
+  }
+
+  .explorer-transfer {
+    flex-wrap: wrap;
+  }
+}

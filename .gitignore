@@ -1,0 +1,320 @@
+# =============================================================================
+# .gitignore for C/C++/Python/JS/TS/Vue/Quasar/Lua/CMake/EdgeAI/Embedded
+# =============================================================================
+
+# == personal ==
+contact.md
+Results.txt
+
+# === OS & Editor ===
+.DS_Store
+.AppleDouble
+.LSOverride
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+xcuserdata/
+DerivedData/
+*.moved-aside
+*.xcuserstate
+*._*
+
+Thumbs.db
+Desktop.ini
+*~
+*.sw?
+*.bak
+*.tmp
+*.orig
+Session.vim
+.gdb_history
+tags
+cscope.*
+.vscode-ctags
+.idea/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.vcproj
+*.vcxproj
+*.vcxproj.*
+
+# === C/C++ ===
+*.o
+*.d
+*.ko
+*.lo
+*.obj
+*.gch
+*.pch
+*.a
+*.la
+*.lai
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.elf
+*.out
+*.i*86
+*.x86_64
+*.hex
+*.map
+*.exp
+*.ilk
+*.slo
+*.smod
+*.su
+.dSYM/
+
+# === Linux Kernel ===
+*.mod
+*.mod.c
+*.cmd
+.tmp_versions/
+Module.symvers
+modules.order
+Mkfile.old
+dkms.conf
+
+# === CMake ===
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+_deps/
+CMakeLists.txt.user
+CMakeUserPresets.json
+cmake-build-*/
+build*/
+out/
+
+# === CUDA ===
+*.i
+*.ii
+*.gpu
+*.ptx
+*.cubin
+*.fatbin
+
+# === gcov ===
+*.gcno
+*.gcda
+*.gcov
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+ENV/
+env/
+.uv/
+.cache/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+develop-eggs/
+.installed.cfg
+*.egg
+*.egg-info/
+.eggs/
+MANIFEST
+wheels/
+*.whl
+share/python-wheels/
+__pypackages__/
+.ipynb_checkpoints/
+*.mo
+*.pot
+
+# === Lua ===
+*.luac
+*.src.rock
+luac.out
+sumneko-lua*/
+
+# === JavaScript/TypeScript/Node ===
+node_modules/
+.pnpm-store/
+.npm/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+*.tgz
+coverage/
+*.lcov
+.nyc_output/
+lib-cov/
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.temp/
+dist/
+dist-ssr/
+
+# === Quasar/Vue ===
+.quasar/
+/quasar.config.*.temporary.compiled*
+/src-capacitor/www
+/src-capacitor/node_modules
+/src-cordova/www
+/src-cordova/node_modules
+/src-cordova/plugins
+/src-cordova/platforms
+/backend/www
+components.d.ts
+auto-imports.d.ts
+/cypress/videos/
+/cypress/screenshots/
+
+# === AI/ML Models ===
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.ckpt
+*.ckpt.*
+*.weights
+*.h5
+*.keras
+*.tflite
+*.pb
+*.engine
+*.plan
+*.parquet
+*.arrow
+
+# === Yocto/OpenWrt/Embedded ===
+/build/tmp/
+/build/cache/
+/build/downloads/
+/build/sstate-cache/
+*.ipk
+*.rpm
+*.deb
+*.apkg
+feeds/
+bin/targets/
+bin/packages/
+staging_dir/
+tmp/
+dl/
+
+# === LVGL ===
+lv_conf.h.bak
+
+# === OpenCV build ===
+opencv_build/
+3rdparty/
+
+# === FFmpeg build ===
+ffbuild/
+config.asm
+config.h
+config.mak
+libavutil/avconfig.h
+
+# === LSP/Indexer caches ===
+.clangd/
+.ccls-cache/
+.cache/clangd/
+compile_commands.json
+
+# === Databases (local dev only) ===
+*.db
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+
+# === Environment & secrets ===
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# === Archives ===
+*.7z
+*.rar
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zst
+
+# === Misc build artifacts ===
+target/
+vendor/
+site/
+_html/
+_install/
+*.wasm
+*.dbg
+crash-*
+core
+!core/
+main
+!main/
+doctest
+!doctest/
+*.vcd
+*.class
+*.jar
+
+# === Debug/Release markers ===
+*.debug
+*.release
+
+# === claude ===
+.claude/**
+!.claude/
+!.claude/settings.json
+!.claude/*.md
+!.claude/commands/**
+!.claude/agents/**
+!.claude/skills/**
+!.claude/rules/**
+!.claude/hooks/**
+**/.claude/worktrees/**
+**/.claude/settings.local.json
+
+# =============================================================================
+# DO NOT IGNORE (remove if present):
+# - uv.lock (Python reproducibility)
+# - poetry.lock (Python reproducibility)  
+# - go.sum (Go module integrity)
+# - Cargo.lock (Rust binary reproducibility)
+# - pnpm-lock.yaml / yarn.lock / package-lock.json (choose ONE, commit it)
+# =============================================================================
